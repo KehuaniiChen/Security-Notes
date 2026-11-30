@@ -19,7 +19,7 @@ SSRF漏洞导致服务器被当作跳板，访问内网敏感资产。
 <img width="1515" height="812" alt="image" src="https://github.com/user-attachments/assets/b82cd2e2-6231-4e76-be7c-ec0a88eee3e6" />
 
 
-## 💥 4. 终极 Payload 与破局思路（核心加分项）
+## 💥 4. 终极 Payload 与破局思路
 最终payload:http://127.0.0.1%2523%40stock.weliketoshop.net/ 
 <img width="1917" height="457" alt="image" src="https://github.com/user-attachments/assets/eae51e67-4060-4324-b981-fdf08fdd22cb" />
 
