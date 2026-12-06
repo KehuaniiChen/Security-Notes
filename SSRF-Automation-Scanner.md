@@ -59,4 +59,5 @@ for payload in payloads:
         print(f"[!] 请求发生异常: {e}")
         print("-" * 60)
 效果显示：
-<img width="1890" height="990" alt="image" src="https://github.com/user-attachments/assets/e7657dae-4d13-4e1d-8279-2b40bc572a4f" />
+<img width="1888" height="777" alt="image" src="https://github.com/user-attachments/assets/f1fcdda7-6ce8-43e5-a48f-7ec029d35524" />
+
